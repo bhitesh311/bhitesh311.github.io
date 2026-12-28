@@ -28,7 +28,10 @@
 {% endif %}
 
 <header>
-  <a href="{{ "/" | relative_url }}" class="title">{{ site.title | escape }}</a>
+  <a href="{{ "/" | relative_url }}" class="site-brand">
+    <img src="{{ "/assets/images/profile.jpg" | relative_url }}" alt="{{ site.title | escape }}" class="profile-avatar">
+    <span class="title">{{ site.title | escape }}</span>
+  </a>
   {% include menu.html menu=pages %}
 </header>
 
