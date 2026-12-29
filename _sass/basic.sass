@@ -1,6 +1,6 @@
 body
-  background: $light
-  color: $dark
+  background: $page-bg
+  color: $text-color
   font-family: $font-family
   font-weight: $font-weight
   font-size: $font-size
@@ -30,6 +30,10 @@ a
   text-decoration: inherit
   &:hover
     text-decoration: underline
+
+@media (prefers-color-scheme: dark)
+  a
+    color: $link-color-dark
 
 header a, footer a, aside a
   color: inherit
